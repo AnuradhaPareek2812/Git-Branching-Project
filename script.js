@@ -19,6 +19,11 @@ function addTask() {
 
     li.textContent = taskText;
 
+    // Complete Task Functionality
+    li.addEventListener("click", function() {
+        li.classList.toggle("completed");
+    });
+
     // Add task to list
     taskList.appendChild(li);
 
